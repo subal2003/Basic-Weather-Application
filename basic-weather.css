@@ -1,0 +1,212 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* General Page Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+    background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1650&q=80") no-repeat center center/cover;
+    backdrop-filter: blur(8px);
+}
+
+.container {
+    text-align: center;
+    color: #333;
+    background-color: rgba(211, 211, 211, 0.52);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    margin: 10px;
+}
+
+/* Search box */
+.search-box {
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    padding: 10px 15px;
+    border-radius: 25px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    width: 250px;
+    font-size: 16px;
+    /* always first letter wilbe capital */
+    text-transform: capitalize;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    background: #fff;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* City name */
+.city {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* country code
+#countryCode{
+    font-size: 1.5rem;
+} */
+/* Weather info */
+.weather {
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.weather img {
+    width: 5rem;
+    height: 5rem;
+}
+
+.temp {
+    font-size: 2rem;
+    color: #0078d7;
+    font-weight: bold;
+}
+
+/* more weather info */
+.weather2 {
+    font-size: 0.9rem;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3.5rem;
+    line-height: 2rem;
+}
+
+/* Loader (spinner) */
+.loader {
+    border: 6px solid #f3f3f3;
+    /* Light gray */
+    border-top: 6px solid #0078d7;
+    /* Blue */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+    display: none;
+    /* Hidden by default */
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Clock section */
+.clock-box {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+    display: inline-block;
+}
+
+.time {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.date {
+    margin-top: 5px;
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Responsive mediaqueries */
+@media screen and (max-width: 352px) {
+
+    .container {
+        max-width: 90%;
+        padding: 1.5rem;
+    }
+
+    .search-box input {
+        width: 85%;
+        font-size: 10px;
+        /* always first letter wilbe capital */
+
+    }
+
+    .search-box button {
+        font-size: 10px;
+    }
+
+    /* City name */
+    .city {
+        font-size: 2rem;
+    }
+
+    /* Clock section */
+    .clock-box {
+        padding: 15px 20px;
+        border-radius: 15px;
+        margin-top: 25px;
+    }
+
+    .time {
+        font-size: 1.5rem;
+    }
+
+    .date {
+        margin-top: 4px;
+        font-size: 1rem;
+
+    }
+
+    body {
+        min-height: 100%;
+    }
+
+    /* Loader (spinner) */
+    .loader {
+        width: 35px;
+        height: 35px;
+    }
+
+
+}
+
+/* fixed screen for too little screen */
+@media screen and (max-width: 234px) {
+
+    body {
+        width: 234px;
+        /* min-height: 100%; */
+    }
+
+}
+
+/* set background for big screen */
+@media screen and (min-height: 505px) {
+    body {
+        height: 100vh;
+    }
+}

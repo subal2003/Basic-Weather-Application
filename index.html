@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Page</title>
+    <!-- link CSS file -->
+    <link rel="stylesheet" href="basic-weather.css">
+    <!-- favicon icon -->
+    <link rel="shortcut icon" href="weather-favicon-32x32.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Search city...">
+            <button onclick="getWeather()">🔍</button>
+        </div>
+
+        <!-- City Name -->
+        <div class="city" id="cityName">Kolkata</div>
+
+        <!-- simple loader -->
+        <div id="loader" class="loader"></div>
+
+        <!-- Weather Info -->
+        <div class="weather">
+            <img id="weatherIcon" src="https://openweathermap.org/img/wn/02d.png" alt="Weather">
+            <span class="temp" id="temperature">20°C</span>
+        </div>
+
+        <!-- Weather Info 2 -->
+        <div class="weather2">
+            <div id="description">Mostly Sunny</div>
+            <p><span id="feelsLike">feels like : 20°C</span></p>
+        </div>
+
+        <!-- Clock -->
+        <div class="clock-box">
+            <div class="time" id="time">08:30 AM</div>
+            <div class="date" id="date">Wednesday 1 December 2021</div>
+        </div>
+    </div>
+    <script src="basic-weather.js"></script>
+</body>
+
+</html>
